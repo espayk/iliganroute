@@ -1,0 +1,6 @@
+{
+  "name": "IliganRoute",
+  "description": "Commuter route planner, jeepney and bus guide, live traffic reports, and road closure advisories for Iligan City.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
